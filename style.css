@@ -1,0 +1,12 @@
+/* Kuk Kai Muay Thai: the public pages (privacy policy, account deletion). Plain, readable on a phone. */
+body { margin: 0; background: #fbf3e0; color: #2a0a0e; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Thai", sans-serif; }
+header { background: #7a0f1c; color: #f6dc8a; padding: 18px 20px; }
+header a { color: #f6dc8a; text-decoration: none; font-weight: 700; font-size: 20px; }
+main { max-width: 760px; margin: 0 auto; padding: 8px 20px 48px; }
+h1 { font-size: 28px; margin: 24px 0 8px; }
+h2 { font-size: 21px; margin: 28px 0 6px; }
+a { color: #7a0f1c; }
+.box { background: #fff; border: 2px solid #c9a24a; border-radius: 10px; padding: 14px 18px; margin: 18px 0; }
+.small { font-size: 14px; color: #5a3a3e; }
+ol li, ul li { margin: 4px 0; }
+footer { max-width: 760px; margin: 0 auto; padding: 0 20px 32px; font-size: 14px; color: #5a3a3e; }
